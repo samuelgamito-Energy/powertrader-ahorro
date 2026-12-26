@@ -1,0 +1,539 @@
+[
+  {
+    "slug": "termo-electrico",
+    "nombre": "Termo eléctrico",
+    "titulo_seo": "¿Cuánto gasta un termo eléctrico al mes y cómo ahorrar? | Calculadora 2.0TD",
+    "descripcion_seo": "Calcula el consumo en kWh y el coste diario, mensual y anual de tu termo eléctrico en España. Compara hora punta vs. hora valle y optimiza tu factura.",
+    "potencia_w": 1500,
+    "horas_dia": 2.5,
+    "dias_mes": 30,
+    "mejor_tramo": "Valle / Solar",
+    "consejo": "Instala un programador horario (enchufe inteligente o reloj en cuadro) para que el termo caliente el agua únicamente en horas valle (00:00-08:00) o en horas solares baratas (12:00-17:00), evitando las horas punta de la tarde-noche.",
+    "afiliado_titulo": "Controla y programa tu termo al céntimo",
+    "afiliado_texto": "Un enchufe inteligente con medidor de consumo (16A) cuesta menos de 15 € y se amortiza en el primer mes al evitar que el termo se encienda en horas punta.",
+    "afiliado_cta": "Ver enchufes medidores 16A recomendados",
+    "afiliado_url": "#afiliado-enchufe-16a",
+    "faq": [
+      {
+        "q": "¿Es mejor dejar el termo eléctrico siempre encendido o apagarlo?",
+        "a": "Si tienes tarifa con discriminación horaria (2.0TD o PVPC), dejarlo siempre encendido hace que recaliente en horas punta caras. Programarlo para que caliente solo 2-3 horas en tramo valle o solar suele ahorrar entre un 30 % y un 50 % en su consumo."
+      },
+      {
+        "q": "¿Cuántos kWh gasta un termo de 80 litros al día?",
+        "a": "Un termo de 80 litros con una resistencia de 1.500 W funcionando unas 2,5 horas efectivas al día consume alrededor de 3,75 kWh diarios (unos 112 kWh al mes)."
+      }
+    ]
+  },
+  {
+    "slug": "lavavajillas",
+    "nombre": "Lavavajillas",
+    "titulo_seo": "¿Cuánto gasta un lavavajillas al mes? | Calculadora de consumo y horas baratas",
+    "descripcion_seo": "Calcula cuánto cuesta poner el lavavajillas en hora punta, llano o valle en España. Ahorra en tu factura eléctrica usando el programa ECO.",
+    "potencia_w": 1800,
+    "horas_dia": 1.0,
+    "dias_mes": 22,
+    "mejor_tramo": "Valle / Solar",
+    "consejo": "Usa el inicio diferido de tu lavavajillas para arrancarlo en tramo valle o solar y selecciona el programa ECO: aunque dure más tiempo, calienta el agua a menor temperatura y consume entre un 20 % y un 35 % menos energía.",
+    "afiliado_titulo": "Mide el consumo real de tu lavavajillas",
+    "afiliado_texto": "Comprueba cuánta energía consume cada programa (ECO vs. intensivo) con un medidor de consumo doméstico o revisa si te compensa cambiar a una tarifa indexada.",
+    "afiliado_cta": "Ver medidores de consumo eléctrico",
+    "afiliado_url": "#afiliado-medidor",
+    "faq": [
+      {
+        "q": "¿Cuánto cuesta cada lavado de lavavajillas?",
+        "a": "Un ciclo estándar consume entre 1,0 y 1,5 kWh (el programa ECO suele rondar 0,8-1,0 kWh). En hora valle puede costar entre 0,10 € y 0,15 €, mientras que en hora punta puede superar los 0,30 €."
+      },
+      {
+        "q": "¿Gasta menos el lavavajillas o fregar a mano?",
+        "a": "El lavavajillas lleno en programa ECO consume menos agua caliente (y por tanto menos energía total) que fregar a mano con agua caliente corriente."
+      }
+    ]
+  },
+  {
+    "slug": "lavadora",
+    "nombre": "Lavadora",
+    "titulo_seo": "¿Cuánto gasta una lavadora al mes? | Calculadora consumo kWh y euros",
+    "descripcion_seo": "Descubre cuánto consume tu lavadora por ciclo y al mes según el precio de la luz. Calcula el ahorro de lavar en frío y en horas valle.",
+    "potencia_w": 1500,
+    "horas_dia": 0.9,
+    "dias_mes": 18,
+    "mejor_tramo": "Valle / Solar",
+    "consejo": "Más del 80 % de la electricidad que consume una lavadora se destina a calentar el agua. Lavar a 20-30 °C en lugar de 60 °C reduce drásticamente el consumo por ciclo.",
+    "afiliado_titulo": "Optimiza tus electrodomésticos grandes",
+    "afiliado_texto": "Si pones lavadoras con frecuencia entre semana, el ahorro de moverlas a fin de semana o tramo valle se nota desde la primera factura.",
+    "afiliado_cta": "Comparar tarifas de luz con horas valle baratas",
+    "afiliado_url": "#afiliado-tarifas",
+    "faq": [
+      {
+        "q": "¿Cuánto gasta una lavadora en agua fría?",
+        "a": "Sin resistencia calentando agua, una lavadora consume apenas entre 0,2 y 0,4 kWh por lavado (solo el giro del motor y el centrifugado)."
+      },
+      {
+        "q": "¿Qué días es más barato poner la lavadora?",
+        "a": "En la tarifa 2.0TD regulada (PVPC) o indexadas, todas las horas del sábado, domingo y festivos nacionales son tramo valle (P3), además de las madrugadas de 00:00 a 08:00."
+      }
+    ]
+  },
+  {
+    "slug": "secadora",
+    "nombre": "Secadora de ropa",
+    "titulo_seo": "¿Cuánto gasta una secadora de ropa al mes? | Calculadora consumo eléctrico",
+    "descripcion_seo": "Calcula el coste real de usar la secadora en España (condensación vs. bomba de calor) según tu tarifa eléctrica y horario.",
+    "potencia_w": 2200,
+    "horas_dia": 1.2,
+    "dias_mes": 12,
+    "mejor_tramo": "Valle / Solar",
+    "consejo": "Centrifuga siempre la ropa al máximo de revoluciones en la lavadora antes de pasarla a la secadora: extraer el agua mecánicamente gasta muchísimo menos que evaporarla con calor.",
+    "afiliado_titulo": "Controla los picos de potencia en tu cuadro",
+    "afiliado_texto": "Si usas secadora y horno a la vez puedes necesitar más potencia contratada. Un medidor de pinza en el cuadro te muestra tus picos reales para no pagar de más.",
+    "afiliado_cta": "Ver medidores de consumo para cuadro eléctrico",
+    "afiliado_url": "#afiliado-shelly",
+    "faq": [
+      {
+        "q": "¿Cuánta diferencia hay entre una secadora normal y una de bomba de calor?",
+        "a": "Una secadora de condensación tradicional ronda los 2.200-2.500 W (~3 kWh por ciclo), mientras que una con bomba de calor suele consumir entre 700 y 1.000 W (~1,2-1,5 kWh por ciclo), menos de la mitad."
+      }
+    ]
+  },
+  {
+    "slug": "aire-acondicionado",
+    "nombre": "Aire acondicionado",
+    "titulo_seo": "¿Cuánto gasta un aire acondicionado por hora y al mes? | Calculadora luz",
+    "descripcion_seo": "Calcula el consumo en kWh y el coste mensual de tu aire acondicionado split o inverter según las horas de uso y el precio de la luz.",
+    "potencia_w": 1000,
+    "horas_dia": 5.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Solar / Llano",
+    "consejo": "Fija el termostato entre 24 °C y 26 °C en verano: cada grado por debajo aumenta el consumo eléctrico en torno a un 7-8 %. En equipos inverter, la potencia media tras enfriar la sala baja respecto al pico inicial.",
+    "afiliado_titulo": "Automatiza el aire acondicionado según el precio de la luz",
+    "afiliado_texto": "Con un controlador WiFi por infrarrojos puedes apagar o subir 2 °C el equipo automáticamente en las horas punta caras.",
+    "afiliado_cta": "Ver controladores WiFi para aire acondicionado",
+    "afiliado_url": "#afiliado-ir-wifi",
+    "faq": [
+      {
+        "q": "¿Cuánto gasta un aire acondicionado inverter de 3.000 frigorías a la hora?",
+        "a": "Su potencia eléctrica nominal suele estar entre 800 W y 1.100 W a plena carga, pero una vez alcanzada la temperatura modulando en inverter baja a 300-600 W de media."
+      }
+    ]
+  },
+  {
+    "slug": "radiador-electrico",
+    "nombre": "Radiador eléctrico / Emisor térmico",
+    "titulo_seo": "¿Cuánto gasta un radiador eléctrico al mes? | Calculadora consumo 2.0TD",
+    "descripcion_seo": "Calcula cuánto te cuesta encender un radiador eléctrico o emisor térmico de bajo consumo al día y al mes según tu tarifa eléctrica.",
+    "potencia_w": 1500,
+    "horas_dia": 4.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Valle / Llano",
+    "consejo": "Todos los radiadores de resistencia eléctrica tienen exactamente un rendimiento del 100 % (1 kWh eléctrico = 1 kWh térmico), incluidos los llamados 'de bajo consumo'. La única forma real de abaratar su uso es programar su encendido en horas baratas o aislar bien la estancia.",
+    "afiliado_titulo": "Evita sustos en la factura de invierno",
+    "afiliado_texto": "Si usas varios radiadores eléctricos en invierno, revisa tu tarifa eléctrica y evita precios fijos altos o excesos de potencia en P1.",
+    "afiliado_cta": "Comparar tarifas de luz para calefacción eléctrica",
+    "afiliado_url": "#afiliado-tarifas",
+    "faq": [
+      {
+        "q": "¿Consumen menos los emisores térmicos cerámicos o de fluido?",
+        "a": "No. Tienen la misma eficiencia energética que un radiador eléctrico convencional de igual potencia; simplemente acumulan el calor algo más de tiempo tras apagarse y lo sueltan de forma más progresiva."
+      }
+    ]
+  },
+  {
+    "slug": "calefactor-bano",
+    "nombre": "Calefactor de baño / Estufa eléctrica",
+    "titulo_seo": "¿Cuánto gasta un calefactor de baño o estufa? | Calculadora kWh",
+    "descripcion_seo": "Calcula cuánto cuesta usar un calefactor portátil de 2.000 W en el baño o salón por hora y al mes en España.",
+    "potencia_w": 2000,
+    "horas_dia": 1.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Valle / Llano",
+    "consejo": "Un calefactor de 2.000 W en el baño durante 1 hora al día consume 60 kWh al mes. Si lo usas justo en la hora punta de la mañana (10:00-14:00) o tarde-noche (18:00-22:00), su coste por hora se multiplica frente al tramo valle.",
+    "afiliado_titulo": "Controla cuándo se enciende tu calefactor",
+    "afiliado_texto": "Un temporizador o enchufe inteligente de 16A evita que el calefactor se quede encendido por descuido y dispare la factura.",
+    "afiliado_cta": "Ver enchufes inteligentes con temporizador 16A",
+    "afiliado_url": "#afiliado-enchufe-16a",
+    "faq": [
+      {
+        "q": "¿Puedo conectar un calefactor de 2.000 W a cualquier enchufe inteligente?",
+        "a": "Solo a enchufes certificados para 16 Amperios (3.680 W) reales y nunca mediante regletas baratas sobrecargadas."
+      }
+    ]
+  },
+  {
+    "slug": "placa-induccion",
+    "nombre": "Placa de inducción",
+    "titulo_seo": "¿Cuánto gasta una placa de inducción al mes? | Calculadora consumo luz",
+    "descripcion_seo": "Calcula el consumo en kWh y el coste mensual de cocinar con placa de inducción en España frente a vitrocerámica.",
+    "potencia_w": 2000,
+    "horas_dia": 1.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Solar / Llano",
+    "consejo": "La inducción calienta directamente el recipiente con un aprovechamiento cercano al 85 %, mucho mayor que la vitrocerámica. Tapa siempre las cazuelas para reducir el tiempo de cocción hasta un 30 %.",
+    "afiliado_titulo": "Mide el consumo total de tu vivienda",
+    "afiliado_texto": "Conoce en tiempo real qué aparatos disparan tu factura con un monitor de consumo eléctrico en el cuadro.",
+    "afiliado_cta": "Ver monitores de consumo WiFi",
+    "afiliado_url": "#afiliado-shelly",
+    "faq": [
+      {
+        "q": "¿Cuánto gasta cocinar 1 hora al día en inducción?",
+        "a": "Con una potencia media equivalente de 2.000 W entre fuegos, 1 hora diaria supone 2 kWh al día (60 kWh al mes)."
+      }
+    ]
+  },
+  {
+    "slug": "vitroceramica",
+    "nombre": "Vitrocerámica",
+    "titulo_seo": "¿Cuánto gasta una vitrocerámica al mes? | Calculadora consumo eléctrico",
+    "descripcion_seo": "Calcula cuántos kWh y euros gasta cocinar con vitrocerámica cada día, mes y año en España.",
+    "potencia_w": 2200,
+    "horas_dia": 1.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Solar / Llano",
+    "consejo": "Apaga el fuego 5 minutos antes de terminar de cocinar: la placa de vitrocerámica conserva el calor residual suficiente para acabar la cocción a coste cero.",
+    "afiliado_titulo": "¿Pagas de más en tu tarifa de luz?",
+    "afiliado_texto": "Si cocinas en horas punta del mediodía o la noche, revisa si una tarifa fija competitiva o indexada con horas solares te sale más barata.",
+    "afiliado_cta": "Comparar tarifas de luz 2.0TD",
+    "afiliado_url": "#afiliado-tarifas",
+    "faq": [
+      {
+        "q": "¿Gasta mucho más la vitrocerámica que la inducción?",
+        "a": "Sí, suele consumir entre un 25 % y un 40 % más energía para calentar lo mismo debido a las pérdidas térmicas del cristal y la inercia."
+      }
+    ]
+  },
+  {
+    "slug": "horno-electrico",
+    "nombre": "Horno eléctrico",
+    "titulo_seo": "¿Cuánto gasta un horno eléctrico al mes y por uso? | Calculadora luz",
+    "descripcion_seo": "Calcula cuánto cuesta encender el horno eléctrico 1 hora en España según la potencia y el tramo horario de tu tarifa.",
+    "potencia_w": 2200,
+    "horas_dia": 0.75,
+    "dias_mes": 15,
+    "mejor_tramo": "Valle / Solar",
+    "consejo": "Evita abrir la puerta del horno durante el cocinado (pierde ~20 % del calor acumulado de golpe) y utiliza el modo convección (ventilador) para cocinar a 20 °C menos en menos tiempo.",
+    "afiliado_titulo": "Alternativa de menor consumo para raciones pequeñas",
+    "afiliado_texto": "Para gratinar o calentar raciones de 1-2 personas, una freidora de aire consume menos de la mitad que precalentar un horno de 60 litros.",
+    "afiliado_cta": "Ver comparativa y precios de freidoras de aire",
+    "afiliado_url": "#afiliado-airfryer",
+    "faq": [
+      {
+        "q": "¿Cuánto cuesta tener el horno encendido 1 hora?",
+        "a": "Aunque su resistencia sea de 2.200-2.500 W, una vez precalentado el termostato corta intermitentemente, por lo que suele gastar entre 1,2 y 1,8 kWh en una hora real."
+      }
+    ]
+  },
+  {
+    "slug": "freidora-aire",
+    "nombre": "Freidora de aire (Air Fryer)",
+    "titulo_seo": "¿Cuánto gasta una freidora de aire (Air Fryer)? | Calculadora consumo",
+    "descripcion_seo": "Calcula el consumo en kWh y el coste real de usar una freidora de aire al mes frente al horno tradicional.",
+    "potencia_w": 1500,
+    "horas_dia": 0.5,
+    "dias_mes": 25,
+    "mejor_tramo": "Solar / Valle",
+    "consejo": "Al tener una cámara muy pequeña, no necesita 15 minutos de precalentamiento como un horno grande, lo que la convierte en una de las formas más eficientes de asar o recalentar.",
+    "afiliado_titulo": "Controla el consumo en cocina",
+    "afiliado_texto": "Comprueba exactamente cuánto consume tu air fryer en cada receta con un enchufe medidor.",
+    "afiliado_cta": "Ver enchufes medidores recomendados",
+    "afiliado_url": "#afiliado-enchufe-16a",
+    "faq": [
+      {
+        "q": "¿Gasta mucha luz la freidora de aire?",
+        "a": "No. Usándola 30 minutos diarios (1.500 W) consume unos 0,75 kWh al día (~22 kWh al mes), menos de la mitad que un horno eléctrico tradicional para el mismo plato."
+      }
+    ]
+  },
+  {
+    "slug": "microondas",
+    "nombre": "Microondas",
+    "titulo_seo": "¿Cuánto gasta un microondas al mes? | Calculadora de consumo eléctrico",
+    "descripcion_seo": "Calcula cuánto consume un microondas en kWh y euros al mes según los minutos de uso diarios.",
+    "potencia_w": 1100,
+    "horas_dia": 0.25,
+    "dias_mes": 30,
+    "mejor_tramo": "Cualquiera (bajo impacto)",
+    "consejo": "Aunque tiene una potencia instantánea alta (1.000-1.200 W), se usa pocos minutos al día, por lo que su impacto en la factura mensual suele ser muy bajo (~8 kWh/mes).",
+    "afiliado_titulo": "Revisa tu tarifa eléctrica",
+    "afiliado_texto": "El microondas apenas pesa en la factura, pero el término fijo de potencia y el precio del kWh de tus equipos grandes sí marcan la diferencia.",
+    "afiliado_cta": "Comparar tarifas eléctricas 2.0TD",
+    "afiliado_url": "#afiliado-tarifas",
+    "faq": [
+      {
+        "q": "¿Gasta el microondas cuando está en reposo (standby)?",
+        "a": "Si tiene reloj digital encendido consume entre 1 y 3 W continuos (~1-2 kWh al mes, apenas unos céntimos)."
+      }
+    ]
+  },
+  {
+    "slug": "frigorifico-nevera",
+    "nombre": "Frigorífico / Nevera Combi",
+    "titulo_seo": "¿Cuánto gasta una nevera o frigorífico al mes? | Calculadora kWh",
+    "descripcion_seo": "Calcula el consumo mensual y anual real de tu frigorífico o nevera combi en España según su potencia media y tarifa.",
+    "potencia_w": 150,
+    "horas_dia": 7.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Continuo (24h)",
+    "consejo": "Aunque la nevera está enchufada 24 horas, el compresor solo arranca a intervalos (unas 6-8 horas efectivas al día). Mantén la nevera a 4-5 °C y el congelador a -18 °C, y limpia el polvo de la rejilla trasera una vez al año.",
+    "afiliado_titulo": "Comprueba si tu nevera vieja gasta el doble",
+    "afiliado_texto": "Un frigorífico con más de 12 años puede consumir el doble que uno moderno eficiente. Mídelo durante 24 horas con un enchufe medidor.",
+    "afiliado_cta": "Ver enchufes medidores de consumo",
+    "afiliado_url": "#afiliado-enchufe-16a",
+    "faq": [
+      {
+        "q": "¿Cuántos kWh gasta un frigorífico combi moderno al mes?",
+        "a": "Un combi moderno eficiente suele consumir entre 20 y 35 kWh al mes (unos 240-400 kWh al año)."
+      }
+    ]
+  },
+  {
+    "slug": "congelador",
+    "nombre": "Congelador vertical o arcón",
+    "titulo_seo": "¿Cuánto gasta un congelador independiente al mes? | Calculadora luz",
+    "descripcion_seo": "Calcula el consumo en kWh y el coste mensual y anual de un congelador vertical o arcón congelador.",
+    "potencia_w": 120,
+    "horas_dia": 7.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Continuo (24h)",
+    "consejo": "Descongela el aparato si se forma una capa de hielo superior a 5 mm: el hielo actúa como aislante y obliga al compresor a trabajar muchas más horas.",
+    "afiliado_titulo": "Detecta consumos ocultos en casa",
+    "afiliado_texto": "Mide el consumo real en 24h de tu arcón congelador para saber si las gomas de la puerta siguen aislando bien.",
+    "afiliado_cta": "Ver medidores de consumo enchufables",
+    "afiliado_url": "#afiliado-enchufe-16a",
+    "faq": [
+      {
+        "q": "¿Cuánto cuesta tener un congelador extra todo el año?",
+        "a": "Un congelador eficiente de tamaño medio consume alrededor de 250-350 kWh al año."
+      }
+    ]
+  },
+  {
+    "slug": "television",
+    "nombre": "Televisión LED / OLED",
+    "titulo_seo": "¿Cuánto gasta una televisión al mes? | Calculadora consumo eléctrico",
+    "descripcion_seo": "Calcula cuántos kWh y euros consume tu televisor Smart TV al mes y al año según las horas que está encendido.",
+    "potencia_w": 110,
+    "horas_dia": 4.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Llano / Valle",
+    "consejo": "Activa el modo de ahorro de energía o brillo automático en los ajustes de imagen: bajar el brillo máximo del panel reduce el consumo hasta un 30 % sin perder calidad en habitaciones con poca luz.",
+    "afiliado_titulo": "Elimina el consumo fantasma en el salón",
+    "afiliado_texto": "Con una regleta inteligente cortas de golpe el standby de TV, barra de sonido y decodificador cuando apagas la tele.",
+    "afiliado_cta": "Ver regletas inteligentes con control WiFi",
+    "afiliado_url": "#afiliado-regleta",
+    "faq": [
+      {
+        "q": "¿Cuánto gasta una tele de 55 pulgadas en 4 horas al día?",
+        "a": "Con un consumo medio de 100-120 W, gasta unos 0,44 kWh diarios (~13 kWh al mes)."
+      }
+    ]
+  },
+  {
+    "slug": "pc-gaming",
+    "nombre": "Ordenador PC Gaming + Monitor",
+    "titulo_seo": "¿Cuánto gasta un PC Gaming al mes? | Calculadora consumo W y kWh",
+    "descripcion_seo": "Calcula el coste real en electricidad de jugar o trabajar con un ordenador de sobremesa potente y monitor al mes.",
+    "potencia_w": 450,
+    "horas_dia": 4.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Valle / Solar",
+    "consejo": "Limita los FPS a la tasa de refresco de tu monitor y activa el plan de energía equilibrado cuando solo estés navegando para que la tarjeta gráfica no consuma en reposo.",
+    "afiliado_titulo": "Mide los vatios reales de tu torre y monitores",
+    "afiliado_texto": "Un medidor en el enchufe te muestra exactamente cuántos vatios chupa tu setup en carga vs. escritorio.",
+    "afiliado_cta": "Ver enchufes medidores recomendados",
+    "afiliado_url": "#afiliado-enchufe-16a",
+    "faq": [
+      {
+        "q": "¿Si mi fuente es de 750 W el PC gasta 750 W todo el rato?",
+        "a": "No. La fuente solo entrega lo que los componentes piden en cada momento: unos 60-90 W en escritorio y 350-550 W jugando a juegos exigentes."
+      }
+    ]
+  },
+  {
+    "slug": "portatil",
+    "nombre": "Ordenador portátil",
+    "titulo_seo": "¿Cuánto gasta un ordenador portátil al mes? | Calculadora consumo",
+    "descripcion_seo": "Calcula cuánto cuesta en luz teletrabajar 8 horas al día con un ordenador portátil durante todo el mes.",
+    "potencia_w": 55,
+    "horas_dia": 8.0,
+    "dias_mes": 22,
+    "mejor_tramo": "Solar / Llano",
+    "consejo": "Un portátil consume entre 5 y 8 veces menos energía que un ordenador de sobremesa tradicional: teletrabajar 8 horas al día supone apenas ~10 kWh al mes.",
+    "afiliado_titulo": "Optimiza tu tarifa si teletrabajas",
+    "afiliado_texto": "Si pasas el día en casa, el gasto del portátil es mínimo pero el de la calefacción o aire acondicionado durante la jornada laboral sí pesa.",
+    "afiliado_cta": "Comparar tarifas de luz para teletrabajo",
+    "afiliado_url": "#afiliado-tarifas",
+    "faq": [
+      {
+        "q": "¿Gasta mucho dejar el cargador del portátil enchufado sin el ordenador?",
+        "a": "Un cargador moderno en vacío consume menos de 0,5 W (apenas unos céntimos al año)."
+      }
+    ]
+  },
+  {
+    "slug": "videoconsola",
+    "nombre": "Videoconsola (PS5 / Xbox)",
+    "titulo_seo": "¿Cuánto gasta una PS5 o Xbox al mes? | Calculadora consumo eléctrico",
+    "descripcion_seo": "Calcula cuántos kWh y euros gasta jugar con tu videoconsola (PS5, Xbox Series X) al mes y en modo reposo.",
+    "potencia_w": 190,
+    "horas_dia": 2.5,
+    "dias_mes": 25,
+    "mejor_tramo": "Valle / Fin de semana",
+    "consejo": "Desactiva la opción de inicio rápido o modo reposo permanente si no necesitas descargar actualizaciones de madrugada; apagarla por completo ahorra energía continua.",
+    "afiliado_titulo": "Regleta con control de standby",
+    "afiliado_texto": "Apaga consola, monitor y altavoces con un solo clic cuando termines de jugar.",
+    "afiliado_cta": "Ver regletas inteligentes WiFi",
+    "afiliado_url": "#afiliado-regleta",
+    "faq": [
+      {
+        "q": "¿Cuántos vatios consume una PS5 jugando?",
+        "a": "Jugando a títulos exigentes consume entre 180 W y 220 W (unos 0,20 kWh por hora de juego)."
+      }
+    ]
+  },
+  {
+    "slug": "router-wifi",
+    "nombre": "Router WiFi (24 horas)",
+    "titulo_seo": "¿Cuánto gasta un router WiFi encendido 24 horas al mes? | Calculadora",
+    "descripcion_seo": "Calcula el consumo eléctrico real de dejar el router WiFi de fibra encendido las 24 horas del día todo el año.",
+    "potencia_w": 12,
+    "horas_dia": 24.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Continuo (24h)",
+    "consejo": "Un router doméstico consume unos 10-15 W constantes. En un mes son ~8,6 kWh (~105 kWh al año): es un consumo pequeño pero constante que conviene tener en cuenta.",
+    "afiliado_titulo": "Auditoría completa de consumos base",
+    "afiliado_texto": "Router, nevera y standby forman el 'consumo base' nocturno de tu casa. Descubre cuánto suma en total.",
+    "afiliado_cta": "Ver medidores de consumo doméstico",
+    "afiliado_url": "#afiliado-shelly",
+    "faq": [
+      {
+        "q": "¿Merece la pena apagar el router por la noche para ahorrar?",
+        "a": "El ahorro económico es muy pequeño (alrededor de 1-2 € al año por cada 4 horas nocturnas apagado), por lo que solo compensa si además quieres desconectar el WiFi por descanso o domótica."
+      }
+    ]
+  },
+  {
+    "slug": "deshumidificador",
+    "nombre": "Deshumidificador",
+    "titulo_seo": "¿Cuánto gasta un deshumidificador al mes? | Calculadora consumo luz",
+    "descripcion_seo": "Calcula cuántos kWh y euros gasta tener encendido un deshumidificador varias horas al día en invierno.",
+    "potencia_w": 350,
+    "horas_dia": 6.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Valle / Solar",
+    "consejo": "Configura el higrostato objetivo en el 50-55 % de humedad relativa en lugar de dejarlo en modo continuo: se apagará solo cuando la estancia alcance el nivel saludable.",
+    "afiliado_titulo": "Programa tu deshumidificador en horas baratas",
+    "afiliado_texto": "Un enchufe inteligente permite encenderlo automáticamente cuando la humedad sube o solo en horas valle.",
+    "afiliado_cta": "Ver enchufes inteligentes con medidor",
+    "afiliado_url": "#afiliado-enchufe-16a",
+    "faq": [
+      {
+        "q": "¿Gasta mucho un deshumidificador para secar la ropa en casa?",
+        "a": "Un equipo de 350 W durante 4 horas consume 1,4 kWh, mucho menos que los 2,5-3 kWh de una secadora eléctrica convencional."
+      }
+    ]
+  },
+  {
+    "slug": "aerotermia",
+    "nombre": "Bomba de calor / Aerotermia",
+    "titulo_seo": "¿Cuánto gasta la aerotermia al mes? | Calculadora consumo eléctrico",
+    "descripcion_seo": "Calcula el consumo eléctrico estimado de un sistema de aerotermia (calefacción, refrigeración y ACS) según horas de trabajo y tarifa.",
+    "potencia_w": 1800,
+    "horas_dia": 5.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Solar / Valle",
+    "consejo": "Con aerotermia, aprovecha la inercia del suelo radiante o el depósito de ACS para impulsar el equipo durante las horas solares del mediodía (11:00-17:00) o el tramo valle, reduciendo el coste por kWh térmico.",
+    "afiliado_titulo": "Monitoriza tu aerotermia al detalle",
+    "afiliado_texto": "Instalar un medidor en la línea dedicada de aerotermia te permite saber el COP real estacional y ajustar la curva climática.",
+    "afiliado_cta": "Ver medidores WiFi para carril DIN",
+    "afiliado_url": "#afiliado-shelly",
+    "faq": [
+      {
+        "q": "¿Por qué la aerotermia gasta menos que los radiadores eléctricos?",
+        "a": "Por cada 1 kWh eléctrico que consume la bomba de calor, extrae calor del aire exterior para entregar entre 3 y 4,5 kWh térmicos en tu vivienda."
+      }
+    ]
+  },
+  {
+    "slug": "depuradora-piscina",
+    "nombre": "Depuradora de piscina",
+    "titulo_seo": "¿Cuánto gasta una depuradora de piscina al mes? | Calculadora luz",
+    "descripcion_seo": "Calcula el consumo mensual de la bomba depuradora de tu piscina en verano y cuánto ahorras filtrando en horas valle o solares.",
+    "potencia_w": 750,
+    "horas_dia": 6.0,
+    "dias_mes": 30,
+    "mejor_tramo": "Valle / Solar",
+    "consejo": "Si no tienes placas solares, programa el reloj del cuadro de la piscina para filtrar en horario valle (00:00-08:00 o fines de semana). Si tienes autoconsumo solar, fíltrala de 11:00 a 17:00 para usar tus excedentes.",
+    "afiliado_titulo": "Automatiza el cuadro de la piscina",
+    "afiliado_texto": "Sustituye el reloj mecánico antiguo por un interruptor WiFi de carril DIN y controla la filtración desde el móvil.",
+    "afiliado_cta": "Ver temporizadores WiFi para cuadro eléctrico",
+    "afiliado_url": "#afiliado-shelly",
+    "faq": [
+      {
+        "q": "¿Cuántos kWh gasta una bomba de piscina de 1 CV al mes?",
+        "a": "Una bomba de 1 CV (~750 W) funcionando 6 horas al día consume 4,5 kWh diarios, unos 135 kWh al mes."
+      }
+    ]
+  },
+  {
+    "slug": "cargador-coche-electrico",
+    "nombre": "Cargador coche eléctrico (Wallbox)",
+    "titulo_seo": "¿Cuánto cuesta cargar un coche eléctrico en casa al mes? | Calculadora",
+    "descripcion_seo": "Calcula el consumo en kWh y el coste mensual de cargar tu coche eléctrico en casa según las horas de carga y tarifa.",
+    "potencia_w": 3700,
+    "horas_dia": 3.0,
+    "dias_mes": 25,
+    "mejor_tramo": "Valle (00:00-08:00)",
+    "consejo": "Cargar siempre en tramo valle (00:00 a 08:00) o con tarifas específicas de vehículo eléctrico reduce el coste a menos de 2 € por cada 100 km, frente a los 8-10 € de un coche de gasolina equivalente.",
+    "afiliado_titulo": "Tarifas especiales para coche eléctrico",
+    "afiliado_texto": "Si cargas en casa de madrugada, existen tarifas con precios nocturnos muy bajos o potencia P2 económica que reducen tu factura drásticamente.",
+    "afiliado_cta": "Comparar tarifas para coche eléctrico",
+    "afiliado_url": "#afiliado-tarifas",
+    "faq": [
+      {
+        "q": "¿Necesito subir la potencia contratada para cargar un coche eléctrico?",
+        "a": "No siempre. En tarifa 2.0TD puedes contratar una potencia distinta para el tramo valle nocturno (P2) más alta que la de día (P1), que es mucho más barata."
+      }
+    ]
+  },
+  {
+    "slug": "plancha-ropa",
+    "nombre": "Plancha de ropa / Centro de planchado",
+    "titulo_seo": "¿Cuánto gasta una plancha de ropa al mes? | Calculadora consumo luz",
+    "descripcion_seo": "Calcula cuántos kWh y euros gasta planchar la ropa cada semana según la potencia de tu plancha y el horario.",
+    "potencia_w": 2200,
+    "horas_dia": 0.4,
+    "dias_mes": 15,
+    "mejor_tramo": "Valle / Fin de semana",
+    "consejo": "Planchar toda la colada junta el fin de semana (cuando todo el día es tramo valle) evita repetir varios calentamientos de la resistencia durante la semana en horas punta.",
+    "afiliado_titulo": "Evita picos de potencia al planchar",
+    "afiliado_texto": "Una plancha de 2.400 W junto al horno o secadora puede hacer saltar el ICP si tienes poca potencia contratada.",
+    "afiliado_cta": "Comparar tarifas y optimizar potencia",
+    "afiliado_url": "#afiliado-tarifas",
+    "faq": [
+      {
+        "q": "¿Cuánto cuesta 1 hora de plancha?",
+        "a": "Entre 1,5 y 2,2 kWh reales (el termostato corta de forma intermitente), lo que supone entre 0,15 € y 0,45 € según el tramo horario."
+      }
+    ]
+  },
+  {
+    "slug": "secador-pelo",
+    "nombre": "Secador de pelo",
+    "titulo_seo": "¿Cuánto gasta un secador de pelo al mes? | Calculadora consumo eléctrico",
+    "descripcion_seo": "Calcula el consumo en kWh y el coste mensual de usar un secador de pelo de 2.000 W cada día.",
+    "potencia_w": 2000,
+    "horas_dia": 0.2,
+    "dias_mes": 30,
+    "mejor_tramo": "Cualquiera (uso corto)",
+    "consejo": "Aunque tiene mucha potencia instantánea (1.800-2.200 W), al usarse 10-15 minutos diarios su gasto mensual es moderado (~12 kWh/mes). Retirar la humedad previa con toalla reduce el tiempo a la mitad.",
+    "afiliado_titulo": "Descubre qué gasta de verdad en tu casa",
+    "afiliado_texto": "A menudo nos preocupamos por el secador o el microondas cuando el verdadero gasto oculto está en el termo eléctrico o la climatización.",
+    "afiliado_cta": "Ver medidores de consumo para casa",
+    "afiliado_url": "#afiliado-enchufe-16a",
+    "faq": [
+      {
+        "q": "¿Cuánto gasta un secador de 2.000 W en 15 minutos?",
+        "a": "Consume 0,5 kWh exactos a máxima potencia."
+      }
+    ]
+  }
+]

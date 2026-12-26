@@ -1,0 +1,57 @@
+{{- define "main" -}}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- if .Description }}
+  <div class="post-description">{{ .Description }}</div>
+  {{- end }}
+</header>
+
+{{- if .Content }}
+<div class="post-content">{{ .Content }}</div>
+{{- end }}
+
+<div class="pt-calc-directory">
+  {{- range .Pages }}
+  <a class="pt-calc-card" href="{{ .Permalink }}">
+    <h2>{{ .Params.nombre | default .Title }}</h2>
+    <p>{{ .Description }}</p>
+    <span class="pt-calc-meta">{{ .Params.potencia_w }} W · Tramo óptimo: {{ .Params.mejor_tramo }}</span>
+  </a>
+  {{- end }}
+</div>
+
+<style>
+.pt-calc-directory {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.pt-calc-card {
+  display: block;
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.1rem;
+  text-decoration: none;
+  transition: border-color 0.15s ease;
+}
+.pt-calc-card:hover { border-color: #2563eb; }
+.pt-calc-card h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.08rem;
+  color: var(--primary);
+}
+.pt-calc-card p {
+  margin: 0 0 0.7rem;
+  font-size: 0.86rem;
+  color: var(--secondary);
+  line-height: 1.45;
+}
+.pt-calc-meta {
+  font-size: 0.76rem;
+  color: #2563eb;
+  font-weight: 600;
+}
+</style>
+{{- end -}}

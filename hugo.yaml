@@ -52,6 +52,10 @@ menu:
       name: "Inicio"
       url: "/"
       weight: 10
+    - identifier: "calculadoras"
+      name: "Calculadoras"
+      url: "/calculadoras/"
+      weight: 15
     - identifier: "articulos"
       name: "Artículos"
       url: "/posts/"
